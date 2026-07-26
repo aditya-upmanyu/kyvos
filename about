@@ -1,1 +1,30 @@
 Hello i will share here about my project
+## Top 3 Projects for VAPT
+
+| # | Project | Type | Best For |
+|---|---------|------|----------|
+| 1 | **Metasploit Framework** | Exploitation Framework | Network & system penetration testing, exploit development, post-exploitation |
+| 2 | **Burp Suite** | Web App Security | Web application testing, intercepting proxies, vulnerability scanning |
+| 3 | **OWASP ZAP** | Web App Scanner | Open-source web app security scanning, automated + manual testing |
+
+**Quick notes:**
+- **Metasploit** — Industry gold standard; used for exploit execution, payload generation, and full pentest workflows.
+- **Burp Suite** — Best for API and web app VAPT; Pro version adds active scanner and advanced intruder.
+- **OWASP ZAP** — Free alternative to Burp; great for CI/CD integration and beginner-friendly VAPT.
+
+---
+
+## Top 2 Projects for SOC
+
+| # | Project | Type | Best For |
+|---|---------|------|----------|
+| 1 | **Wazuh** | SIEM / XDR | Log analysis, threat detection, compliance monitoring, endpoint visibility |
+| 2 | **TheHive** | Incident Response | Case management, alert triage, collaborative SOC investigations |
+
+**Quick notes:**
+- **Wazuh** — Open-source SIEM + XDR; integrates well with ELK stack; covers log ingestion, FIM, vulnerability detection, and compliance (PCI-DSS, HIPAA).
+- **TheHive** — Pairs perfectly with Wazuh or any SIEM; handles alert-to-case workflow, integrates with MISP for threat intel sharing.
+
+---
+
+**Pro tip:** For a complete SOC setup, combine **Wazuh → TheHive → MISP** for detection → response → threat intel pipeline. For VAPT, **Metasploit + Burp Suite** together cover both network and web attack surfaces effectively.
